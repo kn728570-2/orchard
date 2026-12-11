@@ -1,0 +1,25 @@
+{
+  "files": {
+    "PMGR_DUMP.json": {
+      "bytes": 7591,
+      "sha256": "835221992a671482be03636d11787463d1423e353912b57927e9ab222bce8420"
+    },
+    "fid04-broker.jsonl": {
+      "bytes": 285150,
+      "sha256": "2023164e8bcf443415c3c65969c73e162b8b8c57615c1f7f27176d87186dd177"
+    },
+    "fid04-broker.log": {
+      "bytes": 19126,
+      "sha256": "b887f6ee7fc41c2cd7cfc03473eb0dd7b3017f8419c628bf37848c0b732392f4"
+    },
+    "fid04-router.jsonl": {
+      "bytes": 247315,
+      "sha256": "d986ee46e0fff10ae05e9959ce2bb3b838195850b19ca957cc2691212df93391"
+    }
+  },
+  "max_bytes": 33554432,
+  "members": 4,
+  "source": "/dev/shm/wp17-carve7b-20261210-lycht1nv",
+  "status": "DURABLE_READBACK_PASS",
+  "volatile_source_retained": true
+}

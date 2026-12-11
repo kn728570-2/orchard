@@ -1,0 +1,25 @@
+{
+  "files": {
+    "AIC_PINCTRL_DUMP.json": {
+      "bytes": 62541,
+      "sha256": "0f5b60343c6996ad2901c9597ad7e0255762bd97d26a27013b866ec6d53955e9"
+    },
+    "fid04-broker.jsonl": {
+      "bytes": 2731052,
+      "sha256": "76a32dda0794234da74462e60f501934c5fbef6cb33dffae4039bb688000972a"
+    },
+    "fid04-broker.log": {
+      "bytes": 183966,
+      "sha256": "b59ffac7aa0b88b88931f04e90f1e4611b458fd24e7b16bde162ca7c99cb0f01"
+    },
+    "fid04-router.jsonl": {
+      "bytes": 2365824,
+      "sha256": "f731d12ac66a79ccf8351391a5ba74244f2e5507ab476222e8f903594de3e699"
+    }
+  },
+  "max_bytes": 268435456,
+  "members": 4,
+  "source": "/dev/shm/wp17-carve10-20261210-ftu9sgyv",
+  "status": "DURABLE_READBACK_PASS",
+  "volatile_source_retained": true
+}

@@ -115,3 +115,31 @@ raw word-by-word dump has not been independently replayed for this
 document. The report does not establish individual field definitions,
 complete platform coverage or new Orchard feature statuses. It changes
 no driver, device tree, firmware recipe or generated catalogue.
+
+## 6. Raw records attached (2026-12-10)
+
+The word-level dumps and their seals are attached under
+n51-repeatability-20261210-evidence/ in this branch so the
+comparisons above can be replayed without the contributor's
+host. Router/broker journals (tens of MB per campaign) remain
+with the contributor; their SHA-256 pins are in the seal files.
+
+- carve6b-pmgr-dump.json — PMGR 192-word inventory — c5940fe04705545dc6825e849a12caa87e8f2512a38e0b997c7b56cf4d718bf4
+- carve7b-pmgr-dump.json — PMGR 640-word inventory — 835221992a671482be03636d11787463d1423e353912b57927e9ab222bce8420
+- carve9-pmgr-dump.json — complete PMGR census (41,984 words) — 83c04311f074680de49ffb70d83beaa8065ca7c9f8f4e021fc88eb5640d92e73
+- carve10-aic-pinctrl-dump.json — AIC/pinctrl inventory (6,144 words) — 0f5b60343c6996ad2901c9597ad7e0255762bd97d26a27013b866ec6d53955e9
+- carve12-census-dump.json — repeat census + baseline diff (43,264 words) — 45a96ca1a856081aa80b6d6621e71b73aff91a6d6e8e04c28419328f00b16bcf
+- carve*-seal.json / carve*-run-status.json — per-campaign durable seals and run statuses (see files)
+
+Dump JSON schema: windows maps hex base to an array of hex-string
+32-bit words in address order; faults lists flat word indices
+whose reads faulted (sentinel-tagged in the canonical hash);
+nonzero_per_window counts non-fault nonzero words. Carve12's
+record additionally carries diff_vs_carve9 (status, differing-word
+count, and a capped address/value sample) computed against the
+carve9 file above, whose canonical hash recomputes to abb5f62f
+(prefix in section 2).
+
+Section 5's boundary is accordingly narrowed: the raw dumps are
+now in-tree and independently replayable from the files above;
+full transport journals and boot receipts remain contributor-side.

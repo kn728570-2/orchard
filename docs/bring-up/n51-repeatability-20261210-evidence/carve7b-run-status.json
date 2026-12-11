@@ -1,0 +1,8 @@
+{
+  "calls_sent": 641,
+  "carve7_dump_sha256": "67b4f56fba385d4d0ef6d1caaa4fa8d0d7f41cffce6cc22e8e021c8906540799",
+  "carve7_faults": 0,
+  "fid04_regression_reply0": 1,
+  "journals_durable": true,
+  "stage": "COMPLETE"
+}

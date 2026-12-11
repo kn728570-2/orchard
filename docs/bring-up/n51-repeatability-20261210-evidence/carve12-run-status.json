@@ -1,0 +1,8 @@
+{
+  "calls_sent": 43265,
+  "carve12_dump_sha256": "f3365515ba26c3c513c3cb463d0b7c868f2b866db2c815fd695e0dc4d323c84a",
+  "carve12_faults": 0,
+  "fid04_regression_reply0": 1,
+  "journals_durable": true,
+  "stage": "COMPLETE"
+}

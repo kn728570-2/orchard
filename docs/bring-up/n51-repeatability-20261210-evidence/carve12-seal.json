@@ -1,0 +1,25 @@
+{
+  "files": {
+    "CENSUS_DUMP.json": {
+      "bytes": 435279,
+      "sha256": "45a96ca1a856081aa80b6d6621e71b73aff91a6d6e8e04c28419328f00b16bcf"
+    },
+    "fid04-broker.jsonl": {
+      "bytes": 19250109,
+      "sha256": "979a4c41807710b8d100cf93c4c522eb324f0f964311114048eec5d9726760f9"
+    },
+    "fid04-broker.log": {
+      "bytes": 1331489,
+      "sha256": "50506b77d7d53effcea51aa3570d4fdc71de45e00a2486968e9ad3795e3b71ca"
+    },
+    "fid04-router.jsonl": {
+      "bytes": 16653701,
+      "sha256": "6cf2967722167cea827ca0a5b92f9a60ec14f7b7183cc54cbd885cbe093cd490"
+    }
+  },
+  "max_bytes": 268435456,
+  "members": 4,
+  "source": "/dev/shm/wp17-carve12-20261210-r72n4id7",
+  "status": "DURABLE_READBACK_PASS",
+  "volatile_source_retained": true
+}

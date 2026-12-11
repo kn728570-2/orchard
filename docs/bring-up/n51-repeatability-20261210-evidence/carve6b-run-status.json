@@ -1,0 +1,9 @@
+{
+  "calls_sent": 194,
+  "carve6_dump_sha256": "3bab5a91e9665cde2c652b79cc4c8742a860f18b62d36c9df6b5784cf3f54e2a",
+  "carve6_el0_pm": "match",
+  "carve6_faults": 0,
+  "fid04_regression_reply0": 1,
+  "journals_durable": true,
+  "stage": "COMPLETE"
+}
